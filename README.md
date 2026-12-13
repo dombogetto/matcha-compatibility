@@ -3,7 +3,7 @@ Files that allow klei's Matcha Flavoured Minecraft to work with other mods.
 ## Fishing
 So far the only thing in here is compatibility for fishing in Terralith biomes. I basically just guessed based on the temperature values and vibes. This might also fix chickens but I'm not sure yet.
 ### Instructions
-Using a .zip editor like 7zip or WinRAR, open the datapack (or .jar if using the mod version) and navigate to:
+Using a .zip editor like 7zip or WinRAR, open the Matcha datapack (or .jar if using the mod version) and navigate to:
 
 `...\data\minecraft\tags\worldgen\biome`
 
