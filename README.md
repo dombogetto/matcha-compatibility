@@ -7,4 +7,4 @@ Using a .zip editor like 7zip or WinRAR, open the datapack (or .jar if using the
 
 `...\data\minecraft\tags\worldgen\biome`
 
-Copy the files in this repository and replace those in the folder.
+Copy the files in this repository and replace those in the folder. I only included files that need to be modified; since Terralith doesn't add any special oceans or anything there's no need to edit the saltwater biomes.
