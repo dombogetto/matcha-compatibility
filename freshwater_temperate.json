@@ -1,0 +1,29 @@
+{
+	"values": [
+		"minecraft:forest",
+		"minecraft:plains",
+		"minecraft:river",
+		"minecraft:sunflower_plains",
+		"minecraft:flower_forest",
+		"minecraft:cherry_grove",
+		"minecraft:dappled_forest",
+		"terralith:skylands_autumn",
+		"terralith:skylands_spring",
+		"terralith:skylands_summer",
+		"terralith:warm_river",
+		"terralith:blooming_plateau",
+		"terralith:stony_spires",
+		"terralith:alpha_islands",
+		"terralith:blooming_valley",
+		"terralith:lavender_forest",
+		"terralith:lavender_valley",
+		"terralith:mirage_isles",
+		"terralith:moonlight_grove",
+		"terralith:moonlight_valley",
+		"terralith:sakura_grove",
+		"terralith:sakura_valley",
+		"terralith:gravel_beach",
+		"terralith:temperate_highlands",
+		"terralith:arid_highlands"
+	]
+}
